@@ -41,10 +41,10 @@ print(f"\nUsing Device: {DEVICE}")
 # FTP CONFIG
 # =========================================================
 
-FTP_HOST = "ftp.cavedspace.com"
-FTP_USER = "ftpuser"
-FTP_PASS = "TestUser01!!"
-FTP_ROOT = "/Backup"
+FTP_HOST = ""
+FTP_USER = ""
+FTP_PASS = ""
+FTP_ROOT = ""
 
 DEFAULT_SYMBOL = "SPY"
 
